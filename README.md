@@ -51,16 +51,16 @@ While building Monster Vault, I learned how to:
 
 ## 🛒 How the Application Works
 
-1.The user opens the Monster Vault store.
-2.Products are loaded from the SQLite database.
-3.The user can search for products or view best sellers.
-4.Products can be added to the shopping cart.
-5.The user can change quantities or remove products.
-6.The user can register for an account.
-7.Existing users can log in.
-8.The user can proceed to checkout.
-9.The order is sent to the backend.
-10.The order details are stored in the SQLite database.
+-The user opens the Monster Vault store.
+-Products are loaded from the SQLite database.
+-The user can search for products or view best sellers.
+-Products can be added to the shopping cart.
+-The user can change quantities or remove products.
+-The user can register for an account.
+-Existing users can log in.
+-The user can proceed to checkout.
+-The order is sent to the backend.
+-The order details are stored in the SQLite database.
 
 ## ▶️ How to Run the Project
 
