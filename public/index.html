@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Shopping Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="checkLogin()"></body>
+<section class="hero">
+    <div class="heroText">
+        <h1>MONSTER VAULT</h1>
+        <p>Fuel Your Beast ⚡</p>
+        <button class="heroButton" onclick="document.getElementById('products').scrollIntoView({behavior:'smooth'})">
+    Shop Now
+</button>
+    </div>
+
+    <div class="heroImage">
+        <img src="images/original.png.png">
+    </div>
+</section>
+<nav>
+    <h1>🥤 Beverage Store</h1>
+    <ul>
+    <li><a href="#products" onclick="displayProducts(products)">🥤 Flavors</a></li>
+    <li><a href="#products" onclick="showBestSellers()">🔥 Best Sellers</a></li>
+    <li><a href="#products">🏠 Home</a></li>
+    <li><a href="#cartItems">🛒 Cart</a></li>
+</ul>
+    <div class="search">
+        <input
+        id="searchBox"
+        type="text"
+        placeholder="Search products...">
+        <button onclick="searchProduct()">
+            Search
+        </button>
+    </div>
+    <h2>🛒 Cart: <span id="cart">0</span></h2>
+    <button onclick="logout()">Logout</button>
+</nav>
+<div id="products">
+</div>
+<h2>🛒 My Cart</h2>
+<div id="cartItems"></div>
+<footer>
+    <h3>MONSTER VAULT ⚡</h3>
+    <p>Fuel Your Beast.</p>
+    <p>© 2026 Monster Vault</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
